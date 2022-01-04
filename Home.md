@@ -29,7 +29,7 @@ For methods the following attributes of information are provided:
 * Method Type;
 * Method Signature.
 
-![](https://github.com/DGH2112/Delphi-IDE-Explorer/blob/Development/Images/IDEExplorerNewMethods.gif")
+![](https://github.com/DGH2112/Delphi-IDE-Explorer/blob/Development/Images/IDEExplorerNewMethods.gif)
 
 ### Properties
 
